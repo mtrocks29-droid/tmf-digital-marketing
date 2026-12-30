@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TMF Digital Marketing — 3D Editorial Experience</title>
+  <meta
+    name="description"
+    content="TMF Digital Marketing: search visibility, local Google Business optimization, content strategy, and qualified lead pipelines. Review a concrete 7-day sample marketing plan tailored to your region."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Unbounded:wght@500;700;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=7" />
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cur-ring" id="curRing" aria-hidden="true">
+    <span class="cur-label" id="curLabel"></span>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" data-cursor="TOP">
+        <span class="brand-mark" aria-hidden="true">TMF</span>
+        <span class="brand-word">TMF<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#deliverables">7-Day Plan</a>
+        <a href="#work">Work</a>
+        <a href="#packages">Packages</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch between Day and Night mode" title="Toggle Day / Night mode" data-cursor="THEME">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button type="button" class="nav-credits" id="headerCreditsBtn" aria-haspopup="dialog" aria-controls="creditsModal" data-cursor="CREDITS">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span class="mono"><strong id="headerCreditCount">2</strong> credits</span>
+        </button>
+        <a href="#sample-form" class="btn btn-red btn-sm" data-cursor="START">Get Your Plan →</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#services">Services</a>
+      <a href="#deliverables">7-Day Plan</a>
+      <a href="#work">Recent Work</a>
+      <a href="#packages">Packages</a>
+      <a href="#faq">FAQ</a>
+      <a href="#sample-form">Get Your Marketing Plan</a>
+      <button type="button" class="mobile-credits-btn" id="mobileThemeToggle">
+        Switch to <span id="mobileThemeLabel">Day</span> mode
+      </button>
+      <button type="button" class="mobile-credits-btn" id="mobileCreditsBtn">
+        View credits (<span id="mobileCreditCount">2</span> available)
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 3D Scroll-Reactive Hero -->
+    <section class="hero-track" id="heroTrack">
+      <div class="hero-sticky">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <div class="hero-red-glow" aria-hidden="true"></div>
+        <canvas id="gl" aria-hidden="true"></canvas>
+
+        <div class="container hero-content">
+          <div class="hero-top-meta mono">
+            <span>DIGITAL MARKETING</span>
+            <span class="meta-sep">·</span>
+            <span>SINGLE CUSTOMER ACCOUNT</span>
+            <span class="meta-sep">·</span>
+            <span>ZERO DUPLICATE LOGINS</span>
+          </div>
+
+          <div class="hero-center">
+            <h1 class="display-title">
+              TMF<br />
+              <span class="serif-em">Search</span> Growth.
+            </h1>
+            <p class="hero-tagline">
+              Search visibility, local Google Business optimization, content strategy, and qualified lead pipelines.
+            </p>
+          </div>
+
+          <div class="hero-bottom">
+            <p class="hero-desc">
+              Sustainable inbound growth comes from aligned messaging, local search hygiene, and disciplined reporting—not vanity impressions. Review a concrete 7-day sample calendar, SEO metadata set, and keyword positioning plan tailored to your region.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#sample-form" class="btn btn-red btn-lg" data-cursor="BUILD">
+                Get Your Marketing Plan →
+              </a>
+              <button type="button" class="btn btn-dark-ghost btn-lg" id="heroCreditsBtn" data-cursor="VIEW">
+                View credits (<span id="heroCreditCount">2</span> available)
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chalk-White / Ivory Rounded Sheet: Service Categories -->
+    <section class="sheet sheet-light" id="services">
+      <div class="container">
+        <div class="sheet-head">
+          <div>
+            <span class="eyebrow mono">01 · Service Categories</span>
+            <h2 class="section-title">
+              Scoped cleanly under a <span class="serif-em-dark">single</span> account.
+            </h2>
+          </div>
+          <p class="section-lead">
+            Zero duplicate logins. Every organic, local, content, and paid growth pillar works from one disciplined reporting system.
+          </p>
+        </div>
+
+        <div class="pillar-grid">
+          <div class="pillar-card pillar-dark" data-tilt>
+            <span class="pillar-num mono">PILLAR 01</span>
+            <h3>Look <span class="serif-em">credible</span> in local search.</h3>
+            <p>On-page metadata alignment, Google Business Profile restructuring, and high-converting service pages that turn searches into calls.</p>
+            <div class="pillar-tags mono">
+              <span>01 SEO</span>
+              <span>02 CONVERSION</span>
+              <span>03 GBP</span>
+            </div>
+          </div>
+
+          <div class="pillar-card pillar-red" data-tilt>
+            <span class="pillar-num mono">PILLAR 02</span>
+            <h3>Build <span class="serif-em">qualified</span> pipelines.</h3>
+            <p>Editorial content calendars, copy direction, social planning, and ad campaign structuring tracked against real revenue intent.</p>
+            <div class="pillar-tags mono">
+              <span>04 SOCIAL</span>
+              <span>05 CONTENT</span>
+              <span>06 LEAD GEN</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <button type="button" class="service-card" data-service="On-Page &amp; Technical SEO" data-cursor="SELECT" data-tilt>
+            <div class="service-top">
+              <span class="service-idx mono">01</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </div>
+            <h3>On-Page &amp; Technical SEO</h3>
+            <p>Crawl hygiene, schema markup, metadata alignment, internal linking, and intent-mapped service pages.</p>
+            <span class="service-foot mono">Include in sample plan →</span>
+          </button>
+
+          <button type="button" class="service-card" data-service="Website Conversion Optimization" data-cursor="SELECT" data-tilt>
+            <div class="service-top">
+              <span class="service-idx mono">02</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </div>
+            <h3>Website Conversion Optimization</h3>
+            <p>Clear value hierarchy, mobile-first CTA placement, frictionless inquiry forms, and trust signals that convert.</p>
+            <span class="service-foot mono">Include in sample plan →</span>
+          </button>
+
+          <button type="button" class="service-card" data-service="Google Business Profile Management" data-cursor="SELECT" data-tilt>
+            <div class="service-top">
+              <span class="service-idx mono">03</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </div>
+            <h3>Google Business Profile Management</h3>
+            <p>Category structuring, NAP consistency, weekly local updates, geo-relevant Q&amp;A, and structured review replies.</p>
+            <span class="service-foot mono">Include in sample plan →</span>
+          </button>
+
+          <button type="button" class="service-card" data-service="Social Media Strategy &amp; Planning" data-cursor="SELECT" data-tilt>
+            <div class="service-top">
+              <span class="service-idx mono">04</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </div>
+            <h3>Social Media Strategy &amp; Planning</h3>
+            <p>Channel positioning, audience hooks, educational pillars, and consistent brand voice built for local recall.</p>
+            <span class="service-foot mono">Include in sample plan →</span>
+          </button>
+
+          <button type="button" class="service-card" data-service="Content Calendars &amp; Copy Direction" data-cursor="SELECT" data-tilt>
+            <div class="service-top">
+              <span class="service-idx mono">05</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </div>
+            <h3>Content Calendars &amp; Copy Direction</h3>
+            <p>Structured 7-day to 30-day editorial schedules with ready-to-use captions, creative briefs, and call-to-action flows.</p>
+            <span class="service-foot mono">Include in sample plan →</span>
+          </button>
+
+          <button type="button" class="service-card" data-service="Lead Generation &amp; Ad Campaign Structuring" data-cursor="SELECT" data-tilt>
+            <div class="service-top">
+              <span class="service-idx mono">06</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </div>
+            <h3>Lead Generation &amp; Ad Campaign Structuring</h3>
+            <p>High-intent campaign architecture, landing page alignment, conversion event tracking, and disciplined CAC reporting.</p>
+            <span class="service-foot mono">Include in sample plan →</span>
+          </button>
+
+          <button type="button" class="service-card" data-service="Analytics, Attribution &amp; Reporting" data-cursor="SELECT" data-tilt>
+            <div class="service-top">
+              <span class="service-idx mono">07</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </div>
+            <h3>Analytics, Attribution &amp; Reporting</h3>
+            <p>GA4, Google Tag Manager, Meta Pixel/CAPI, call tracking, and clear revenue-focused reporting dashboards.</p>
+            <span class="service-foot mono">Include in sample plan →</span>
+          </button>
+
+          <button type="button" class="service-card" data-service="Email, WhatsApp &amp; CRM Automation" data-cursor="SELECT" data-tilt>
+            <div class="service-top">
+              <span class="service-idx mono">08</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </div>
+            <h3>Email, WhatsApp &amp; CRM Automation</h3>
+            <p>Automated follow-up flows, lead nurturing sequences, CRM pipeline setup, and instant WhatsApp inquiry routing.</p>
+            <span class="service-foot mono">Include in sample plan →</span>
+          </button>
+
+          <button type="button" class="service-card" data-service="AI Search (GEO) &amp; Online Reputation" data-cursor="SELECT" data-tilt>
+            <div class="service-top">
+              <span class="service-idx mono">09</span>
+              <span class="service-plus" aria-hidden="true">+</span>
+            </div>
+            <h3>AI Search (GEO) &amp; Online Reputation</h3>
+            <p>Google AI Overview &amp; generative search readiness, brand citation hygiene, review velocity, and trust management.</p>
+            <span class="service-foot mono">Include in sample plan →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizontal Kinetic Marquee -->
+    <section class="marquee-band" aria-label="Service ticker">
+      <div class="marquee-track">
+        <span>On-Page SEO</span><span class="m-dot">·</span>
+        <span>GBP Optimization</span><span class="m-dot">·</span>
+        <span>7-Day Content Calendar</span><span class="m-dot">·</span>
+        <span>Conversion Optimization</span><span class="m-dot">·</span>
+        <span>Lead Pipelines</span><span class="m-dot">·</span>
+        <span>Social Strategy</span><span class="m-dot">·</span>
+        <span>On-Page SEO</span><span class="m-dot">·</span>
+        <span>GBP Optimization</span><span class="m-dot">·</span>
+        <span>7-Day Content Calendar</span><span class="m-dot">·</span>
+        <span>Conversion Optimization</span><span class="m-dot">·</span>
+        <span>Lead Pipelines</span><span class="m-dot">·</span>
+        <span>Social Strategy</span><span class="m-dot">·</span>
+      </div>
+    </section>
+
+    <!-- What You Receive -->
+    <section class="sheet sheet-light" id="deliverables">
+      <div class="container">
+        <div class="sheet-head">
+          <div>
+            <span class="eyebrow mono">02 · What You Receive</span>
+            <h2 class="section-title">
+              Sample type: <span class="serif-em-dark">7-Day</span> Marketing Plan.
+            </h2>
+          </div>
+          <p class="section-lead">
+            SEO metadata, keyword direction, sample captions, campaign angle, and 7-day content calendar—ready to review before any commitment.
+          </p>
+        </div>
+
+        <div class="deliverables-grid">
+          <div class="tab-stack" role="tablist" aria-label="Sample deliverables">
+            <button type="button" class="d-tab active" role="tab" aria-selected="true" data-tab="seo">
+              <span class="d-idx mono">01</span>
+              <span class="d-copy">
+                <strong>Target keyword map and location-specific SEO metadata</strong>
+                <small>Primary/secondary intent clusters, title tags, meta descriptions, and page mapping.</small>
+              </span>
+            </button>
+
+            <button type="button" class="d-tab" role="tab" aria-selected="false" data-tab="gbp">
+              <span class="d-idx mono">02</span>
+              <span class="d-copy">
+                <strong>Google Business Profile optimization checklist</strong>
+                <small>Categories, NAP consistency, service menu copy, photos, and review response workflow.</small>
+              </span>
+            </button>
+
+            <button type="button" class="d-tab" role="tab" aria-selected="false" data-tab="calendar">
+              <span class="d-idx mono">03</span>
+              <span class="d-copy">
+                <strong>Structured 7-day to 30-day editorial content calendar</strong>
+                <small>Daily format mix, topic hooks, sample captions, campaign angle, and CTA direction.</small>
+              </span>
+            </button>
+
+            <button type="button" class="d-tab" role="tab" aria-selected="false" data-tab="funnel">
+              <span class="d-idx mono">04</span>
+              <span class="d-copy">
+                <strong>Lead funnel tracking recommendations and review cadence</strong>
+                <small>Call/form attribution, UTM hygiene, qualification stages, and weekly review scorecard.</small>
+              </span>
+            </button>
+          </div>
+
+          <div class="sample-stage" role="tabpanel">
+            <div class="panel-view active" id="panel-seo">
+              <div class="panel-top">
+                <h3 class="panel-title">Keyword Map &amp; SEO Metadata</h3>
+                <span class="mono panel-tag">LOCATION-SPECIFIC</span>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Keyword Cluster</th>
+                      <th>Intent</th>
+                      <th>Target URL</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>best dental clinic in Gurugram</td>
+                      <td><span class="intent-pill high">Local High</span></td>
+                      <td class="mono">/clinic-gurugram</td>
+                    </tr>
+                    <tr>
+                      <td>invisible braces cost near me</td>
+                      <td><span class="intent-pill comm">Commercial</span></td>
+                      <td class="mono">/orthodontics</td>
+                    </tr>
+                    <tr>
+                      <td>painless root canal specialist</td>
+                      <td><span class="intent-pill high">Service</span></td>
+                      <td class="mono">/root-canal-care</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="serp-card">
+                <div class="serp-url mono">horizondental.in › clinic-gurugram</div>
+                <div class="serp-title">Horizon Dental Clinic Gurugram | Orthodontics &amp; Care</div>
+                <div class="serp-desc">Book an appointment with experienced dentists &amp; orthodontists in Gurugram. Transparent care plans, modern diagnostics, and same-week consultations.</div>
+              </div>
+            </div>
+
+            <div class="panel-view" id="panel-gbp">
+              <div class="panel-top">
+                <h3 class="panel-title">GBP Optimization Checklist</h3>
+                <span class="mono panel-tag" id="gbpProgressLabel">3 / 5 CHECKED</span>
+              </div>
+              <div class="checklist" id="gbpChecklist">
+                <label class="check-row">
+                  <input type="checkbox" checked />
+                  <span>Primary &amp; secondary local categories aligned with highest-margin services</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" checked />
+                  <span>NAP (Name, Address, Phone) verified across website footer &amp; directories</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" checked />
+                  <span>Service menu rewritten with region-specific keywords and clear CTAs</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" />
+                  <span>Weekly geo-tagged clinic/team update post scheduled with booking link</span>
+                </label>
+                <label class="check-row">
+                  <input type="checkbox" />
+                  <span>Structured 24-hour review response template deployed for all ratings</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="panel-view" id="panel-calendar">
+              <div class="panel-top">
+                <h3 class="panel-title">7-Day Editorial Content Calendar</h3>
+                <span class="mono panel-tag">SAMPLE DIRECTION</span>
+              </div>
+              <div class="cal-grid">
+                <div class="cal-item">
+                  <span class="mono cal-day">DAY 01 · GBP POST</span>
+                  <strong>Service Spotlight</strong>
+                  <p>Short local update answering top search query with direct call CTA.</p>
+                </div>
+                <div class="cal-item">
+                  <span class="mono cal-day">DAY 02 · CAROUSEL</span>
+                  <strong>3 Signs You Need a Check</strong>
+                  <p>Educational breakdown building trust before pitching a consultation.</p>
+                </div>
+                <div class="cal-item">
+                  <span class="mono cal-day">DAY 03 · SHORT VIDEO</span>
+                  <strong>Process Walkthrough</strong>
+                  <p>25-sec clip reducing first-visit anxiety with clear voiceover hook.</p>
+                </div>
+                <div class="cal-item">
+                  <span class="mono cal-day">DAY 04 · SEO FAQ</span>
+                  <strong>Cost &amp; Timeline Clarity</strong>
+                  <p>Copy aligned to commercial keywords for landing page &amp; social.</p>
+                </div>
+                <div class="cal-item">
+                  <span class="mono cal-day">DAY 05 · PROOF</span>
+                  <strong>Review Highlight</strong>
+                  <p>Testimonial graphic tied to a specific service outcome.</p>
+                </div>
+                <div class="cal-item">
+                  <span class="mono cal-day">DAY 06 · STORY</span>
+                  <strong>Local Area Q&amp;A Poll</strong>
+                  <p>Interactive poll capturing objections and driving DM inquiries.</p>
+                </div>
+                <div class="cal-item cal-wide">
+                  <span class="mono cal-day">DAY 07 · CONVERSION</span>
+                  <strong>Direct Booking Angle &amp; Recap</strong>
+                  <p>Availability summary, location pin, and single-step booking link for high-intent leads.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-view" id="panel-funnel">
+              <div class="panel-top">
+                <h3 class="panel-title">Lead Funnel &amp; Review Cadence</h3>
+                <span class="mono panel-tag">WEEKLY DISCIPLINE</span>
+              </div>
+              <div class="funnel-stack">
+                <div class="funnel-item">
+                  <div class="funnel-bar" style="width:100%"></div>
+                  <strong>1. Discovery (UTM + GBP Insights)</strong>
+                  <span>Track map views, non-brand clicks, and local pack impressions.</span>
+                </div>
+                <div class="funnel-item">
+                  <div class="funnel-bar" style="width:74%"></div>
+                  <strong>2. High-Intent Action</strong>
+                  <span>Dedicated call tracking, WhatsApp click events, and form submissions.</span>
+                </div>
+                <div class="funnel-item">
+                  <div class="funnel-bar" style="width:50%"></div>
+                  <strong>3. Qualified Pipeline</strong>
+                  <span>Separate genuine inquiries from spam; report cost per qualified lead.</span>
+                </div>
+                <div class="funnel-item">
+                  <div class="funnel-bar" style="width:32%"></div>
+                  <strong>4. Weekly Review Cadence</strong>
+                  <span>15-min check-in: top query, conversion leak, next 7-day adjustment.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent Marketing Work -->
+    <section class="work-section" id="work">
+      <div class="container">
+        <div class="sheet-head light">
+          <div>
+            <span class="eyebrow mono red">03 · Recent Marketing Work</span>
+            <h2 class="section-title white">
+              Made to drive <span class="serif-em">qualified</span> calls.
+            </h2>
+          </div>
+          <p class="section-lead dim">
+            Real execution across metadata, local clinic categories, weekly calendars, and disciplined reporting.
+          </p>
+        </div>
+
+        <article class="case-feature-card" id="openCaseSheetBtn" data-cursor="VIEW CASE" data-tilt>
+          <div class="case-feature-left">
+            <div class="case-meta mono">
+              <span>01</span>
+              <span>·</span>
+              <span>GURUGRAM</span>
+              <span>·</span>
+              <span>6-MONTH ENGAGEMENT</span>
+            </div>
+            <h3>Horizon Dental &amp; Orthodontic Clinic</h3>
+            <p class="case-sub-heading">Local Search &amp; Google Business Restructuring</p>
+            <p class="case-desc">
+              Aligned service-page metadata, local clinic categories, weekly educational content calendars, and structured review responses.
+            </p>
+            <div class="case-pills mono">
+              <span>On-page SEO</span>
+              <span>GBP optimization</span>
+              <span>Monthly content plans</span>
+            </div>
+            <button type="button" class="btn btn-red btn-sm case-open-btn">
+              Open Full Case Study Sheet →
+            </button>
+          </div>
+
+          <div class="case-feature-right">
+            <div class="case-stat-hero">
+              <span class="stat-big">2.6×</span>
+              <span class="stat-cap">increase in qualified appointment calls</span>
+            </div>
+            <div class="mini-bars" aria-hidden="true">
+              <div class="mbar" style="height:36%"><span>M1</span></div>
+              <div class="mbar" style="height:46%"><span>M2</span></div>
+              <div class="mbar" style="height:58%"><span>M3</span></div>
+              <div class="mbar" style="height:72%"><span>M4</span></div>
+              <div class="mbar" style="height:86%"><span>M5</span></div>
+              <div class="mbar accent" style="height:100%"><span>M6</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Packages Section (Startup-Friendly India Pricing) -->
+    <section class="packages-section" id="packages">
+      <div class="container">
+        <div class="sheet-head light">
+          <div>
+            <span class="eyebrow mono red">04 · Startup Packages</span>
+            <h2 class="section-title white">
+              Transparent plans for <span class="serif-em">every</span> stage.
+            </h2>
+          </div>
+          <p class="section-lead dim">
+            Monthly retainers benchmarked for Indian startups. Ad spend paid directly to Google/Meta. Prices exclusive of 18% GST.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <article class="pkg-card" data-tilt>
+            <div class="pkg-top">
+              <span class="mono pkg-tier">01 · STARTER</span>
+              <span class="mono pkg-tag">EARLY STAGE</span>
+            </div>
+            <div class="pkg-price">
+              <strong>₹14,999</strong>
+              <span>/ month</span>
+            </div>
+            <p class="pkg-desc">Best for bootstrapped startups and local businesses building search &amp; map hygiene.</p>
+            <ul class="pkg-list">
+              <li>Google Business Profile setup &amp; weekly posts</li>
+              <li>On-page SEO for up to 5 core pages</li>
+              <li>8 social posts / month (1 platform)</li>
+              <li>Monthly review &amp; ranking summary</li>
+            </ul>
+            <a href="https://wa.me/918920031147?text=Hi%20TMF%20Digital%20Marketing%2C%20I%20am%20interested%20in%20the%20Starter%20Package%20(%E2%82%B914%2C999%2Fmonth)." target="_blank" rel="noopener noreferrer" class="btn btn-dark-ghost btn-block" data-cursor="CHAT">
+              Choose Starter on WhatsApp →
+            </a>
+          </article>
+
+          <article class="pkg-card featured" data-tilt>
+            <div class="pkg-top">
+              <span class="mono pkg-tier">02 · GROWTH</span>
+              <span class="mono pkg-tag gold">MOST POPULAR</span>
+            </div>
+            <div class="pkg-price">
+              <strong>₹29,999</strong>
+              <span>/ month</span>
+            </div>
+            <p class="pkg-desc">Ideal for growing startups focused on consistent inbound calls &amp; qualified leads.</p>
+            <ul class="pkg-list">
+              <li>Full On-Page &amp; Technical SEO + keyword map</li>
+              <li>Complete GBP management &amp; review replies</li>
+              <li>12–15 posts/reels (2 platforms) + 30-day calendar</li>
+              <li>Conversion recommendations &amp; fortnightly reporting</li>
+            </ul>
+            <a href="https://wa.me/918920031147?text=Hi%20TMF%20Digital%20Marketing%2C%20I%20am%20interested%20in%20the%20Growth%20Package%20(%E2%82%B929%2C999%2Fmonth)." target="_blank" rel="noopener noreferrer" class="btn btn-red btn-block" data-cursor="POPULAR">
+              Choose Growth on WhatsApp →
+            </a>
+          </article>
+
+          <article class="pkg-card" data-tilt>
+            <div class="pkg-top">
+              <span class="mono pkg-tier">03 · PERFORMANCE</span>
+              <span class="mono pkg-tag">SCALING</span>
+            </div>
+            <div class="pkg-price">
+              <strong>₹59,999</strong>
+              <span>/ month</span>
+            </div>
+            <p class="pkg-desc">Built for funded startups &amp; multi-location brands scaling across organic + paid.</p>
+            <ul class="pkg-list">
+              <li>Full SEO + 4 optimized content articles / month</li>
+              <li>Priority GBP management across locations</li>
+              <li>20+ content assets + copy &amp; ad creatives</li>
+              <li>Google &amp; Meta ad structuring + weekly funnel review</li>
+            </ul>
+            <a href="https://wa.me/918920031147?text=Hi%20TMF%20Digital%20Marketing%2C%20I%20am%20interested%20in%20the%20Performance%20Package%20(%E2%82%B959%2C999%2Fmonth)." target="_blank" rel="noopener noreferrer" class="btn btn-dark-ghost btn-block" data-cursor="CHAT">
+              Choose Performance on WhatsApp →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section (Chalk/Ivory Sheet) -->
+    <section class="sheet sheet-light" id="faq">
+      <div class="container">
+        <div class="sheet-head">
+          <div>
+            <span class="eyebrow mono">05 · Straight Answers</span>
+            <h2 class="section-title">
+              Frequently asked <span class="serif-em-dark">questions.</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Clear terms before we start. Have a specific question? Reach out directly on WhatsApp or email.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>What is included in the 7-day sample marketing plan?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p>You receive a location-specific keyword map, SEO metadata recommendations, a Google Business Profile checklist, a structured 7-day editorial content calendar, and lead funnel tracking suggestions tailored to your region.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Is Google/Meta ad spend included in the monthly package?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p>No. Retainer fees cover strategy, setup, creative direction, optimization, and reporting. Paid media budget is paid directly to Google or Meta from your own ad account so you keep 100% transparency and control.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>How long does it take to see SEO and Google Business results?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p>Google Business Profile hygiene and review workflows often show movement in calls and map views within 4–8 weeks. Sustainable organic SEO rankings typically compound over 3–6 months of consistent execution.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Is there a minimum lock-in period for startups?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p>We recommend a 3-month minimum commitment because SEO, local search positioning, and content calendars need 60–90 days to compound properly. There are no forced 12-month lock-ins.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Will I need separate logins for SEO, GBP, and content?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p>No. Everything is scoped cleanly under a single customer account with zero duplicate logins, aligned messaging, and unified reporting focused on qualified leads rather than vanity impressions.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Are package prices inclusive of GST?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </summary>
+            <p>Listed monthly prices are exclusive of 18% GST. Formal GST invoices are shared every month with clean scope documentation.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sample Plan Form -->
+    <section class="form-section" id="sample-form">
+      <div class="container">
+        <div class="form-grid">
+          <div class="form-intro">
+            <span class="eyebrow mono red">04 · Request Sample</span>
+            <h2 class="section-title white">
+              Get your <span class="serif-em">7-day</span> plan.
+            </h2>
+            <p class="section-lead dim">
+              Under a minute. Generate a tailored 7-day sample plan preview inside your single customer account using 1 available credit.
+            </p>
+
+            <div class="credits-card">
+              <div class="credits-top mono">
+                <span>AVAILABLE CREDITS</span>
+                <strong id="formCreditCount">2 available</strong>
+              </div>
+              <div class="credit-bars" id="formCreditDots" aria-hidden="true">
+                <span class="c-bar active"></span>
+                <span class="c-bar active"></span>
+              </div>
+              <p class="credits-note">Scoped under one customer account with zero duplicate logins. Each credit unlocks 1 tailored 7-day sample plan.</p>
+            </div>
+
+            <div class="direct-contact-card">
+              <span class="mono contact-eyebrow">DIRECT CONTACT</span>
+              <a href="https://wa.me/918920031147?text=Hi%20TMF%20Digital%20Marketing%2C%20I%20would%20like%20to%20discuss%20a%207-day%20marketing%20plan." target="_blank" rel="noopener noreferrer" class="contact-row">
+                <span>WhatsApp</span>
+                <strong>+91 89200 31147 →</strong>
+              </a>
+              <a href="mailto:Mtrocks29@gmail.com" class="contact-row">
+                <span>Email</span>
+                <strong>Mtrocks29@gmail.com</strong>
+              </a>
+              <a href="https://maps.google.com/maps?sca_esv=4189bbcfe7dda0d4&amp;mstk=AUtExfC5aVzdX7QRR4GgWBHf6rY3I4cyXvD44z2RcXmJBZ14lZQ4MRmFOALS-nfG638LeoSF3WqDZV0UGUtA6UD2fNFe7MOavUQAcYvdgVbydJeekdw7nsM-UIg3iNqcOup2HYcyQlztNIalW6LEjiY2PnTrwqcPuvRLm6bxFD4tWbJgZ87bQ8jKklQHRhvFTiCuXLc4&amp;hl=en&amp;pvq=Cg0vZy8xMXp6X19uZmhmSh50aGUgbWFuYWdpbmcgZmlybSBtYXAgcCBkaWtoYW-AAQGQAQE&amp;fvr=1&amp;vet=10CAAQoqAOahcKEwiggKGWs_uYAxUAAAAAHQAAAAAQBQ..i&amp;cs=0&amp;um=1&amp;ie=UTF-8&amp;fb=1&amp;gl=in&amp;sa=X&amp;ftid=0x8a9450955be13865:0x77885e3b85c7c82b" target="_blank" rel="noopener noreferrer" class="contact-row">
+                <span>Location</span>
+                <strong>View on Google Maps ↗</strong>
+              </a>
+            </div>
+          </div>
+
+          <form class="brief-form" id="marketingPlanForm" novalidate>
+            <div class="row-2">
+              <div class="field">
+                <label class="mono" for="businessName">BUSINESS NAME *</label>
+                <input type="text" id="businessName" placeholder="e.g. Horizon Dental Clinic" required />
+              </div>
+              <div class="field">
+                <label class="mono" for="region">CITY / REGION *</label>
+                <input type="text" id="region" placeholder="e.g. Gurugram, Haryana" required />
+              </div>
+            </div>
+
+            <div class="row-2">
+              <div class="field">
+                <label class="mono" for="industry">INDUSTRY *</label>
+                <select id="industry" required>
+                  <option value="">Select industry</option>
+                  <option value="Healthcare &amp; Clinics">Healthcare &amp; Clinics</option>
+                  <option value="Real Estate &amp; Architecture">Real Estate &amp; Architecture</option>
+                  <option value="Home Services &amp; Interiors">Home Services &amp; Interiors</option>
+                  <option value="Education &amp; Coaching">Education &amp; Coaching</option>
+                  <option value="Hospitality &amp; Retail">Hospitality &amp; Retail</option>
+                  <option value="B2B &amp; Professional Services">B2B &amp; Professional Services</option>
+                </select>
+              </div>
+              <div class="field">
+                <label class="mono" for="email">WORK EMAIL *</label>
+                <input type="email" id="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="mono">FOCUS SERVICE CATEGORIES</label>
+              <div class="chip-grid" id="serviceChipGroup">
+                <label class="chip">
+                  <input type="checkbox" value="On-Page &amp; Technical SEO" checked />
+                  <span>01 SEO</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" value="Website Conversion Optimization" />
+                  <span>02 Conversion</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" value="Google Business Profile Management" checked />
+                  <span>03 GBP</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" value="Social Media Strategy &amp; Planning" />
+                  <span>04 Social</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" value="Content Calendars &amp; Copy Direction" checked />
+                  <span>05 Content</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" value="Lead Generation &amp; Ad Campaign Structuring" />
+                  <span>06 Lead Gen</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" value="Analytics, Attribution &amp; Reporting" />
+                  <span>07 Analytics</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" value="Email, WhatsApp &amp; CRM Automation" />
+                  <span>08 Automation</span>
+                </label>
+                <label class="chip">
+                  <input type="checkbox" value="AI Search (GEO) &amp; Online Reputation" />
+                  <span>09 AI Search / ORM</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="mono" for="goal">PRIMARY GROWTH GOAL</label>
+              <input type="text" id="goal" placeholder="e.g. Increase qualified appointment calls in 90 days" />
+            </div>
+
+            <div class="form-error" id="formError" role="alert" hidden></div>
+
+            <button type="submit" class="btn btn-red btn-lg btn-block" id="submitPlanBtn" data-cursor="GENERATE">
+              Generate My 7-Day Sample Plan (Uses 1 Credit)
+            </button>
+          </form>
+        </div>
+
+        <div class="generated-plan" id="generatedPlan" hidden>
+          <div class="gen-head">
+            <div>
+              <span class="mono red-tag">TAILORED SAMPLE READY</span>
+              <h3 id="genPlanTitle">7-Day Marketing Plan</h3>
+              <p id="genPlanMeta"></p>
+            </div>
+            <div class="gen-btns">
+              <button type="button" class="btn btn-dark-ghost btn-sm" id="copyPlanBtn">Copy Plan</button>
+              <button type="button" class="btn btn-dark-ghost btn-sm" id="printPlanBtn">Print / Save PDF</button>
+            </div>
+          </div>
+          <div class="gen-grid" id="generatedGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div>
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">TMF</span>
+          <span class="brand-word">TMF<span class="brand-dot">.</span></span>
+        </a>
+        <p class="footer-note">
+          Sustainable inbound growth from aligned messaging, local search hygiene, and disciplined reporting—not vanity impressions.
+        </p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <span class="mono footer-h">SECTIONS</span>
+          <a href="#services">Service Categories</a>
+          <a href="#deliverables">7-Day Sample Plan</a>
+          <a href="#work">Horizon Dental Case</a>
+          <a href="#packages">Startup Packages</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div>
+          <span class="mono footer-h">CONTACT</span>
+          <a href="https://wa.me/918920031147?text=Hi%20TMF%20Digital%20Marketing%2C%20I%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer">WhatsApp: +91 89200 31147</a>
+          <a href="mailto:Mtrocks29@gmail.com">Mtrocks29@gmail.com</a>
+          <a href="https://maps.google.com/maps?sca_esv=4189bbcfe7dda0d4&amp;mstk=AUtExfC5aVzdX7QRR4GgWBHf6rY3I4cyXvD44z2RcXmJBZ14lZQ4MRmFOALS-nfG638LeoSF3WqDZV0UGUtA6UD2fNFe7MOavUQAcYvdgVbydJeekdw7nsM-UIg3iNqcOup2HYcyQlztNIalW6LEjiY2PnTrwqcPuvRLm6bxFD4tWbJgZ87bQ8jKklQHRhvFTiCuXLc4&amp;hl=en&amp;pvq=Cg0vZy8xMXp6X19uZmhmSh50aGUgbWFuYWdpbmcgZmlybSBtYXAgcCBkaWtoYW-AAQGQAQE&amp;fvr=1&amp;vet=10CAAQoqAOahcKEwiggKGWs_uYAxUAAAAAHQAAAAAQBQ..i&amp;cs=0&amp;um=1&amp;ie=UTF-8&amp;fb=1&amp;gl=in&amp;sa=X&amp;ftid=0x8a9450955be13865:0x77885e3b85c7c82b" target="_blank" rel="noopener noreferrer">Google Maps Address ↗</a>
+          <button type="button" class="footer-link-btn" id="footerCreditsBtn">View credits</button>
+          <button type="button" class="footer-link-btn" id="resetDemoBtn">Reset demo credits</button>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom mono">
+      <span>© 2026 TMF DIGITAL MARKETING</span>
+      <span>SINGLE ACCOUNT · ZERO DUPLICATE LOGINS</span>
+    </div>
+  </footer>
+
+  <!-- Warm Beige Slide-Up Case Study Sheet -->
+  <div class="case-sheet-backdrop" id="caseSheet" role="dialog" aria-modal="true" aria-labelledby="caseSheetTitle" hidden>
+    <div class="case-sheet-paper">
+      <div class="case-sheet-top">
+        <span class="mono">CASE STUDY 01 · GURUGRAM · 6-MONTH ENGAGEMENT</span>
+        <button type="button" class="sheet-close" id="closeCaseSheet" aria-label="Close case study">×</button>
+      </div>
+      <div class="case-sheet-body">
+        <h2 id="caseSheetTitle">Horizon Dental &amp; Orthodontic Clinic</h2>
+        <p class="case-sheet-sub">Local Search &amp; Google Business Restructuring</p>
+        <div class="case-sheet-stat">
+          <span class="sheet-stat-num">2.6×</span>
+          <span>increase in qualified appointment calls within 6 months</span>
+        </div>
+        <p class="case-sheet-copy">
+          Aligned service-page metadata, local clinic categories, weekly educational content calendars, and structured review responses—turning scattered local impressions into a predictable appointment pipeline.
+        </p>
+        <div class="sheet-deliverables">
+          <h4>DELIVERABLES</h4>
+          <div class="sheet-pills mono">
+            <span>On-page SEO</span>
+            <span>GBP optimization</span>
+            <span>Monthly content plans</span>
+          </div>
+        </div>
+        <div class="sheet-cta-row">
+          <a href="#sample-form" class="btn btn-red btn-lg" id="caseSheetCta">Get a Similar 7-Day Plan →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Credits Modal -->
+  <div class="modal-backdrop" id="creditsModal" role="dialog" aria-modal="true" aria-labelledby="creditsModalTitle" hidden>
+    <div class="modal-box">
+      <div class="modal-top">
+        <h3 id="creditsModalTitle">Your Sample Credits</h3>
+        <button type="button" class="sheet-close dark" id="closeCreditsModal" aria-label="Close modal">×</button>
+      </div>
+      <div class="modal-content">
+        <div class="modal-credit-banner">
+          <span class="modal-num" id="modalCreditCount">2</span>
+          <div>
+            <strong>Sample Credits Available</strong>
+            <p>Each credit generates a tailored 7-day marketing plan with SEO metadata, GBP checklist, and content calendar.</p>
+          </div>
+        </div>
+        <h4 class="mono modal-h">SAVED PLANS HISTORY</h4>
+        <div id="savedPlansList" class="saved-list">
+          <p class="empty-msg">No plans generated yet.</p>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-dark-ghost btn-sm" id="modalResetBtn">Reset to 2 Credits</button>
+        <a href="#sample-form" class="btn btn-red btn-sm" id="modalGoFormBtn">Use a Credit →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/918920031147?text=Hi%20TMF%20Digital%20Marketing%2C%20I%20would%20like%20to%20discuss%20a%207-day%20marketing%20plan."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-fab"
+    aria-label="Chat on WhatsApp"
+    title="Chat on WhatsApp (+91 89200 31147)"
+    data-cursor="WHATSAPP"
+  >
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.96L0 24l6.33-1.66a11.88 11.88 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42zM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.89 9.9zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+    </svg>
+  </a>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="script.js?v=6"></script>
+</body>
+</html>
